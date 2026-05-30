@@ -1,0 +1,118 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bui-space-1-5);
+  font-family: var(--bui-font-sans);
+}
+
+.label {
+  font-size: var(--bui-font-size-sm);
+  font-weight: var(--bui-font-weight-medium);
+  color: var(--bui-color-foreground);
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  gap: var(--bui-space-2);
+  box-sizing: border-box;
+  width: 100%;
+  background-color: var(--bui-color-surface-raised);
+  border: 1px solid var(--bui-color-border-strong);
+  border-radius: var(--bui-radius-md);
+  color: var(--bui-color-foreground);
+  transition:
+    border-color var(--bui-transition-fast) var(--bui-ease-standard),
+    box-shadow var(--bui-transition-fast) var(--bui-ease-standard);
+}
+
+.control:focus-within {
+  border-color: var(--bui-color-primary);
+  box-shadow: 0 0 0 2px var(--bui-color-focus-ring);
+}
+
+.control[data-invalid] {
+  border-color: var(--bui-color-danger);
+}
+.control[data-invalid]:focus-within {
+  box-shadow: 0 0 0 2px var(--bui-color-danger);
+}
+
+.control[data-disabled] {
+  background-color: var(--bui-color-surface-sunken);
+  cursor: not-allowed;
+}
+
+/* Sizes set the inner height + horizontal padding on the control. */
+.sm .control {
+  min-height: 2rem;
+  padding-inline: var(--bui-space-2);
+  font-size: var(--bui-font-size-sm);
+}
+.md .control {
+  min-height: 2.5rem;
+  padding-inline: var(--bui-space-3);
+  font-size: var(--bui-font-size-base);
+}
+.lg .control {
+  min-height: 3rem;
+  padding-inline: var(--bui-space-4);
+  font-size: var(--bui-font-size-lg);
+}
+
+.input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: inherit;
+  font: inherit;
+}
+.input::placeholder {
+  color: var(--bui-color-foreground-subtle);
+}
+.input:disabled {
+  cursor: not-allowed;
+}
+
+.affix {
+  display: inline-flex;
+  align-items: center;
+  color: var(--bui-color-foreground-muted);
+  flex-shrink: 0;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--bui-space-1);
+  background: transparent;
+  border: none;
+  border-radius: var(--bui-radius-sm);
+  color: var(--bui-color-foreground-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.action:hover {
+  color: var(--bui-color-foreground);
+}
+.action:focus-visible {
+  outline: 2px solid var(--bui-color-focus-ring);
+  outline-offset: 1px;
+}
+
+.helper {
+  margin: 0;
+  font-size: var(--bui-font-size-sm);
+  color: var(--bui-color-foreground-muted);
+}
+
+.error {
+  margin: 0;
+  font-size: var(--bui-font-size-sm);
+  color: var(--bui-color-danger);
+}

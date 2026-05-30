@@ -1,0 +1,92 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bui-space-2);
+  font-family: var(--bui-font-sans);
+  font-size: var(--bui-font-size-base);
+  color: var(--bui-color-foreground);
+}
+.root[data-disabled] {
+  opacity: 0.6;
+}
+
+.switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0;
+  background-color: var(--bui-color-border-strong);
+  border: none;
+  border-radius: var(--bui-radius-full);
+  cursor: pointer;
+  transition: background-color var(--bui-transition-base) var(--bui-ease-standard);
+}
+.switch[data-state='checked'] {
+  background-color: var(--bui-color-primary);
+}
+.switch:disabled {
+  cursor: not-allowed;
+}
+.switch:focus-visible {
+  outline: 2px solid var(--bui-color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Track sizing per size; thumb diameter is track-height minus padding. */
+.sm .switch {
+  width: 1.75rem;
+  height: 1rem;
+}
+.md .switch {
+  width: 2.25rem;
+  height: 1.25rem;
+}
+.lg .switch {
+  width: 2.75rem;
+  height: 1.5rem;
+}
+
+.thumb {
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  aspect-ratio: 1;
+  transform: translate(0, -50%);
+  background-color: var(--bui-color-primary-foreground);
+  border-radius: var(--bui-radius-full);
+  box-shadow: var(--bui-shadow-sm);
+  transition: transform var(--bui-transition-base) var(--bui-ease-standard);
+}
+
+.sm .thumb {
+  width: 0.75rem;
+}
+.md .thumb {
+  width: 1rem;
+}
+.lg .thumb {
+  width: 1.25rem;
+}
+
+/* Checked: shift the thumb to the right edge (track − thumb − 2× 2px gutter). */
+.sm .switch[data-state='checked'] .thumb {
+  transform: translate(0.75rem, -50%);
+}
+.md .switch[data-state='checked'] .thumb {
+  transform: translate(1rem, -50%);
+}
+.lg .switch[data-state='checked'] .thumb {
+  transform: translate(1.25rem, -50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .switch,
+  .thumb {
+    transition: none;
+  }
+}
+
+.label {
+  user-select: none;
+}
