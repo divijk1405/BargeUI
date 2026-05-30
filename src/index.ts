@@ -20,6 +20,13 @@ export {
   type RadioProps,
   type RadioSize,
 } from './components/Radio';
+export {
+  Modal,
+  type ModalRootProps,
+  type ModalTriggerProps,
+  type ModalContentProps,
+  type ModalCloseProps,
+} from './components/Modal';
 
 // Theme
 export { ThemeProvider, type ThemeProviderProps } from './theme/ThemeProvider';
@@ -28,6 +35,8 @@ export { type Theme, type ThemeContextValue } from './theme/ThemeContext';
 
 // Hooks
 export { useId } from './hooks/useId';
+export { useFocusTrap, type UseFocusTrapOptions } from './hooks/useFocusTrap';
+export { useEscapeKey } from './hooks/useEscapeKey';
 
 // Utils
 export { cn, type ClassValue } from './utils/cn';

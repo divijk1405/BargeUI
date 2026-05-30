@@ -26,7 +26,7 @@ Storybook-driven.
 | 3   | Storybook + a11y addons           | ✅ Shipped |
 | 4   | Button + ButtonGroup              | ✅ Shipped |
 | 5   | Input, Checkbox, Radio, Switch    | ✅ Shipped |
-| 6   | Modal / Dialog                    | 🚧 Planned |
+| 6   | Modal / Dialog                    | ✅ Shipped |
 | 7   | Tooltip                           | 🚧 Planned |
 | 8   | Tabs                              | 🚧 Planned |
 | 9   | Toast                             | 🚧 Planned |

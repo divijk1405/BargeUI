@@ -1,0 +1,89 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--bui-z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--bui-space-4);
+  background-color: var(--bui-color-overlay);
+  animation: bui-modal-overlay-in var(--bui-transition-base) var(--bui-ease-out);
+}
+.overlay[data-state='closed'] {
+  animation: bui-modal-overlay-out var(--bui-transition-base) var(--bui-ease-in) forwards;
+}
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 32rem;
+  max-height: calc(100vh - 2 * var(--bui-space-4));
+  background-color: var(--bui-color-surface-raised);
+  color: var(--bui-color-foreground);
+  border: 1px solid var(--bui-color-border);
+  border-radius: var(--bui-radius-lg);
+  box-shadow: var(--bui-shadow-xl);
+  outline: none;
+  animation: bui-modal-content-in var(--bui-transition-base) var(--bui-ease-out);
+}
+.content[data-state='closed'] {
+  animation: bui-modal-content-out var(--bui-transition-base) var(--bui-ease-in) forwards;
+}
+
+.header {
+  flex-shrink: 0;
+  padding: var(--bui-space-4) var(--bui-space-6);
+  border-bottom: 1px solid var(--bui-color-border);
+}
+.title {
+  margin: 0;
+  font-size: var(--bui-font-size-lg);
+  font-weight: var(--bui-font-weight-semibold);
+}
+
+.body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: var(--bui-space-6);
+}
+
+.footer {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--bui-space-3);
+  padding: var(--bui-space-4) var(--bui-space-6);
+  border-top: 1px solid var(--bui-color-border);
+}
+
+@keyframes bui-modal-overlay-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes bui-modal-overlay-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes bui-modal-content-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+@keyframes bui-modal-content-out {
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay,
+  .content {
+    animation-duration: 1ms;
+  }
+}
