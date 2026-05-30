@@ -4,7 +4,7 @@
 
 **Production-grade, accessible, tree-shakable React component library.**
 
-[![CI](https://github.com/divijkathuria/bargeui/actions/workflows/ci.yml/badge.svg)](https://github.com/divijkathuria/bargeui/actions/workflows/ci.yml)
+[![CI](https://github.com/divijk1405/BargeUI/actions/workflows/ci.yml/badge.svg)](https://github.com/divijk1405/BargeUI/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/bargeui.svg)](https://www.npmjs.com/package/bargeui)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/bargeui)](https://bundlephobia.com/package/bargeui)
 [![downloads](https://img.shields.io/npm/dm/bargeui.svg)](https://www.npmjs.com/package/bargeui)
@@ -121,7 +121,7 @@ npm run size       # size-limit budgets
 
 ## Links
 
-- **Storybook**: https://divijkathuria.github.io/bargeui
+- **Storybook**: https://divijk1405.github.io/BargeUI
 - **npm**: https://www.npmjs.com/package/bargeui
 - **WAI-ARIA APG**: https://www.w3.org/WAI/ARIA/apg/patterns/
 
