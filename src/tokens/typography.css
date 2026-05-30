@@ -1,0 +1,39 @@
+/**
+ * Typography scale — font families, sizes, line heights, weights, tracking.
+ */
+:root {
+  /* Font families */
+  --bui-font-sans:
+    system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji';
+  --bui-font-mono:
+    ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+
+  /* Font sizes — xs through 3xl */
+  --bui-font-size-xs: 0.75rem; /* 12px */
+  --bui-font-size-sm: 0.875rem; /* 14px */
+  --bui-font-size-base: 1rem; /* 16px */
+  --bui-font-size-lg: 1.125rem; /* 18px */
+  --bui-font-size-xl: 1.25rem; /* 20px */
+  --bui-font-size-2xl: 1.5rem; /* 24px */
+  --bui-font-size-3xl: 1.875rem; /* 30px */
+
+  /* Line heights */
+  --bui-line-height-none: 1;
+  --bui-line-height-tight: 1.25;
+  --bui-line-height-snug: 1.375;
+  --bui-line-height-normal: 1.5;
+  --bui-line-height-relaxed: 1.625;
+  --bui-line-height-loose: 2;
+
+  /* Font weights */
+  --bui-font-weight-regular: 400;
+  --bui-font-weight-medium: 500;
+  --bui-font-weight-semibold: 600;
+  --bui-font-weight-bold: 700;
+
+  /* Letter spacing */
+  --bui-letter-spacing-tight: -0.015em;
+  --bui-letter-spacing-normal: 0;
+  --bui-letter-spacing-wide: 0.025em;
+}

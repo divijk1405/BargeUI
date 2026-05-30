@@ -1,0 +1,18 @@
+/**
+ * Spacing scale — rem-based, 4px base unit (key × 0.25rem).
+ *
+ * Half-steps use a dash: `--bui-space-0-5` = 0.125rem.
+ */
+:root {
+  --bui-space-0: 0;
+  --bui-space-0-5: 0.125rem; /* 2px */
+  --bui-space-1: 0.25rem; /* 4px */
+  --bui-space-1-5: 0.375rem; /* 6px */
+  --bui-space-2: 0.5rem; /* 8px */
+  --bui-space-3: 0.75rem; /* 12px */
+  --bui-space-4: 1rem; /* 16px */
+  --bui-space-6: 1.5rem; /* 24px */
+  --bui-space-8: 2rem; /* 32px */
+  --bui-space-12: 3rem; /* 48px */
+  --bui-space-16: 4rem; /* 64px */
+}

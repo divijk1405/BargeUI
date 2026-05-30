@@ -50,6 +50,11 @@ module.exports = {
   },
   overrides: [
     {
+      // The dev playground is an app entry, not a fast-refresh module boundary.
+      files: ['dev/**/*'],
+      rules: { 'react-refresh/only-export-components': 'off' },
+    },
+    {
       // Vitest exposes describe/it/expect/vi as globals (config: globals: true).
       files: ['**/*.test.{ts,tsx}', 'vitest.setup.ts', 'tests/**/*'],
       globals: {

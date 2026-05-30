@@ -1,0 +1,138 @@
+/**
+ * bargeui design tokens — single entry point.
+ *
+ * Import order:
+ *   1. Primitive scales (colors, spacing, typography) on :root.
+ *   2. Non-color primitives (radii, shadows, transitions, z-index) below.
+ *   3. Semantic role tokens, themed via [data-theme]. Light is the default
+ *      (applied to :root) so apps work with no ThemeProvider; dark overrides
+ *      only the semantic layer.
+ *
+ * Components must consume the semantic `--bui-color-*` tokens, never the raw
+ * palette, so a theme swap re-skins the whole library.
+ */
+@import './colors.css';
+@import './spacing.css';
+@import './typography.css';
+
+:root {
+  /* Radii */
+  --bui-radius-sm: 0.125rem;
+  --bui-radius-md: 0.375rem;
+  --bui-radius-lg: 0.5rem;
+  --bui-radius-full: 9999px;
+
+  /* Shadows */
+  --bui-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --bui-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --bui-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --bui-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+  /* Transitions */
+  --bui-transition-fast: 150ms;
+  --bui-transition-base: 200ms;
+  --bui-transition-slow: 300ms;
+  --bui-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --bui-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --bui-ease-out: cubic-bezier(0, 0, 0.2, 1);
+
+  /* z-index scale */
+  --bui-z-hide: -1;
+  --bui-z-base: 0;
+  --bui-z-dropdown: 1000;
+  --bui-z-sticky: 1100;
+  --bui-z-overlay: 1300;
+  --bui-z-modal: 1400;
+  --bui-z-popover: 1500;
+  --bui-z-toast: 1600;
+  --bui-z-tooltip: 1700;
+}
+
+/* ── Semantic role tokens: LIGHT (default) ───────────────────────────────── */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bui-color-background: var(--bui-white);
+  --bui-color-surface: var(--bui-gray-50);
+  --bui-color-surface-raised: var(--bui-white);
+  --bui-color-surface-sunken: var(--bui-gray-100);
+
+  --bui-color-foreground: var(--bui-gray-900);
+  --bui-color-foreground-muted: var(--bui-gray-600);
+  --bui-color-foreground-subtle: var(--bui-gray-500);
+  --bui-color-foreground-on-emphasis: var(--bui-white);
+
+  --bui-color-border: var(--bui-gray-200);
+  --bui-color-border-strong: var(--bui-gray-300);
+
+  --bui-color-primary: var(--bui-primary-600);
+  --bui-color-primary-hover: var(--bui-primary-700);
+  --bui-color-primary-active: var(--bui-primary-800);
+  --bui-color-primary-subtle: var(--bui-primary-50);
+  --bui-color-primary-foreground: var(--bui-white);
+
+  --bui-color-success: var(--bui-success-600);
+  --bui-color-success-subtle: var(--bui-success-50);
+  --bui-color-success-foreground: var(--bui-white);
+
+  --bui-color-warning: var(--bui-warning-600);
+  --bui-color-warning-subtle: var(--bui-warning-50);
+  --bui-color-warning-foreground: var(--bui-white);
+
+  --bui-color-danger: var(--bui-danger-600);
+  --bui-color-danger-hover: var(--bui-danger-700);
+  --bui-color-danger-subtle: var(--bui-danger-50);
+  --bui-color-danger-foreground: var(--bui-white);
+
+  --bui-color-info: var(--bui-info-600);
+  --bui-color-info-subtle: var(--bui-info-50);
+  --bui-color-info-foreground: var(--bui-white);
+
+  --bui-color-focus-ring: var(--bui-primary-500);
+  --bui-color-overlay: rgb(2 6 23 / 0.5);
+}
+
+/* ── Semantic role tokens: DARK ──────────────────────────────────────────── */
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bui-color-background: var(--bui-gray-950);
+  --bui-color-surface: var(--bui-gray-900);
+  --bui-color-surface-raised: var(--bui-gray-800);
+  --bui-color-surface-sunken: var(--bui-gray-950);
+
+  --bui-color-foreground: var(--bui-gray-50);
+  --bui-color-foreground-muted: var(--bui-gray-400);
+  --bui-color-foreground-subtle: var(--bui-gray-500);
+  --bui-color-foreground-on-emphasis: var(--bui-white);
+
+  --bui-color-border: var(--bui-gray-800);
+  --bui-color-border-strong: var(--bui-gray-700);
+
+  --bui-color-primary: var(--bui-primary-500);
+  --bui-color-primary-hover: var(--bui-primary-400);
+  --bui-color-primary-active: var(--bui-primary-300);
+  --bui-color-primary-subtle: var(--bui-primary-950);
+  --bui-color-primary-foreground: var(--bui-gray-950);
+
+  --bui-color-success: var(--bui-success-500);
+  --bui-color-success-subtle: rgb(34 197 94 / 0.15);
+  --bui-color-success-foreground: var(--bui-gray-950);
+
+  --bui-color-warning: var(--bui-warning-500);
+  --bui-color-warning-subtle: rgb(245 158 11 / 0.15);
+  --bui-color-warning-foreground: var(--bui-gray-950);
+
+  --bui-color-danger: var(--bui-danger-500);
+  --bui-color-danger-hover: var(--bui-danger-400, #f87171);
+  --bui-color-danger-subtle: rgb(239 68 68 / 0.15);
+  --bui-color-danger-foreground: var(--bui-gray-950);
+
+  --bui-color-info: var(--bui-info-500);
+  --bui-color-info-subtle: rgb(14 165 233 / 0.15);
+  --bui-color-info-foreground: var(--bui-gray-950);
+
+  --bui-color-focus-ring: var(--bui-primary-400);
+  --bui-color-overlay: rgb(0 0 0 / 0.6);
+}

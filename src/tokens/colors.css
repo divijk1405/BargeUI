@@ -1,0 +1,66 @@
+/**
+ * Primitive color palette — theme-agnostic raw values.
+ *
+ * These are the only place hex literals are allowed. Semantic role tokens
+ * (background, foreground, border, …) in tokens.css reference these and are
+ * what components should consume, so a single theme swap re-skins everything.
+ */
+:root {
+  /* Gray (neutral) 50–950 */
+  --bui-gray-50: #f8fafc;
+  --bui-gray-100: #f1f5f9;
+  --bui-gray-200: #e2e8f0;
+  --bui-gray-300: #cbd5e1;
+  --bui-gray-400: #94a3b8;
+  --bui-gray-500: #64748b;
+  --bui-gray-600: #475569;
+  --bui-gray-700: #334155;
+  --bui-gray-800: #1e293b;
+  --bui-gray-900: #0f172a;
+  --bui-gray-950: #020617;
+
+  /* Primary (blue) 50–950 */
+  --bui-primary-50: #eff6ff;
+  --bui-primary-100: #dbeafe;
+  --bui-primary-200: #bfdbfe;
+  --bui-primary-300: #93c5fd;
+  --bui-primary-400: #60a5fa;
+  --bui-primary-500: #3b82f6;
+  --bui-primary-600: #2563eb;
+  --bui-primary-700: #1d4ed8;
+  --bui-primary-800: #1e40af;
+  --bui-primary-900: #1e3a8a;
+  --bui-primary-950: #172554;
+
+  /* Success (green) — 5-step */
+  --bui-success-50: #f0fdf4;
+  --bui-success-100: #dcfce7;
+  --bui-success-500: #22c55e;
+  --bui-success-600: #16a34a;
+  --bui-success-700: #15803d;
+
+  /* Warning (amber) — 5-step */
+  --bui-warning-50: #fffbeb;
+  --bui-warning-100: #fef3c7;
+  --bui-warning-500: #f59e0b;
+  --bui-warning-600: #d97706;
+  --bui-warning-700: #b45309;
+
+  /* Danger (red) — 5-step */
+  --bui-danger-50: #fef2f2;
+  --bui-danger-100: #fee2e2;
+  --bui-danger-500: #ef4444;
+  --bui-danger-600: #dc2626;
+  --bui-danger-700: #b91c1c;
+
+  /* Info (sky) — 5-step */
+  --bui-info-50: #f0f9ff;
+  --bui-info-100: #e0f2fe;
+  --bui-info-500: #0ea5e9;
+  --bui-info-600: #0284c7;
+  --bui-info-700: #0369a1;
+
+  /* Static helpers (do not change across themes) */
+  --bui-white: #ffffff;
+  --bui-black: #000000;
+}
