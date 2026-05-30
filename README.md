@@ -31,7 +31,7 @@ Storybook-driven.
 | 8   | Tabs                              | ✅ Shipped |
 | 9   | Toast                             | ✅ Shipped |
 | 10  | Select (combobox)                 | ✅ Shipped |
-| 11  | Library build + tree-shaking      | 🚧 Planned |
+| 11  | Library build + tree-shaking      | ✅ Shipped |
 | 12  | CI/CD, docs deploy, npm publish   | 🚧 Planned |
 
 ## Development
