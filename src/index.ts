@@ -46,6 +46,13 @@ export {
   type ToastAction,
   type ToastContextValue,
 } from './components/Toast';
+export {
+  Select,
+  type SelectRootProps,
+  type SelectTriggerProps,
+  type SelectGroupProps,
+  type SelectOptionProps,
+} from './components/Select';
 
 // Theme
 export { ThemeProvider, type ThemeProviderProps } from './theme/ThemeProvider';

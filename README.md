@@ -30,7 +30,7 @@ Storybook-driven.
 | 7   | Tooltip                           | ✅ Shipped |
 | 8   | Tabs                              | ✅ Shipped |
 | 9   | Toast                             | ✅ Shipped |
-| 10  | Select (combobox)                 | 🚧 Planned |
+| 10  | Select (combobox)                 | ✅ Shipped |
 | 11  | Library build + tree-shaking      | 🚧 Planned |
 | 12  | CI/CD, docs deploy, npm publish   | 🚧 Planned |
 
