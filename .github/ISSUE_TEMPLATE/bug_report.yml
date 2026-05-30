@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a bug in bargeui
+labels: ['bug']
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug, including what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Steps to reproduce, ideally a minimal code sample or a link.
+    validations:
+      required: true
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      placeholder: e.g. Select, Modal
+  - type: input
+    id: version
+    attributes:
+      label: bargeui version
+      placeholder: e.g. 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: a11y
+    attributes:
+      label: Is this an accessibility issue?
+      options:
+        - 'No'
+        - 'Yes — keyboard'
+        - 'Yes — screen reader'
+        - 'Yes — axe/contrast'

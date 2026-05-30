@@ -15,6 +15,12 @@ coverage
 # Storybook
 storybook-static
 
+# Playwright
+playwright-report
+test-results
+blob-report
+playwright/.cache
+
 # Logs
 logs
 *.log
