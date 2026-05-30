@@ -1,0 +1,35 @@
+.tooltip {
+  z-index: var(--bui-z-tooltip);
+  max-width: 18rem;
+  padding: var(--bui-space-1-5) var(--bui-space-2);
+  background-color: var(--bui-color-foreground);
+  color: var(--bui-color-background);
+  font-family: var(--bui-font-sans);
+  font-size: var(--bui-font-size-sm);
+  line-height: var(--bui-line-height-snug);
+  border-radius: var(--bui-radius-md);
+  box-shadow: var(--bui-shadow-md);
+  width: max-content;
+  animation: bui-tooltip-in var(--bui-transition-fast) var(--bui-ease-out);
+}
+
+.arrow {
+  fill: var(--bui-color-foreground);
+}
+
+.disabledWrapper {
+  display: inline-flex;
+}
+
+@keyframes bui-tooltip-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tooltip {
+    animation-duration: 1ms;
+  }
+}

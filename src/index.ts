@@ -27,6 +27,7 @@ export {
   type ModalContentProps,
   type ModalCloseProps,
 } from './components/Modal';
+export { Tooltip, type TooltipProps, type TooltipPlacement } from './components/Tooltip';
 
 // Theme
 export { ThemeProvider, type ThemeProviderProps } from './theme/ThemeProvider';
