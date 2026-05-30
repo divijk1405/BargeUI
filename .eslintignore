@@ -1,0 +1,9 @@
+dist
+coverage
+storybook-static
+node_modules
+*.cjs
+
+# Dot-directories are ignored by default; re-include Storybook config so it is
+# linted like the rest of the source.
+!.storybook

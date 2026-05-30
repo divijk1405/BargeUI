@@ -55,6 +55,12 @@ module.exports = {
       rules: { 'react-refresh/only-export-components': 'off' },
     },
     {
+      // Stories and Storybook config export metadata objects, not just
+      // components; fast-refresh boundaries don't apply.
+      files: ['**/*.stories.tsx', '.storybook/**/*', 'src/foundations/**/*'],
+      rules: { 'react-refresh/only-export-components': 'off' },
+    },
+    {
       // Vitest exposes describe/it/expect/vi as globals (config: globals: true).
       files: ['**/*.test.{ts,tsx}', 'vitest.setup.ts', 'tests/**/*'],
       globals: {
@@ -70,5 +76,4 @@ module.exports = {
       },
     },
   ],
-  ignorePatterns: ['dist', 'coverage', 'storybook-static', 'node_modules', '*.cjs'],
 };
