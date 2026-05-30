@@ -1,0 +1,97 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bui-space-4);
+}
+.root[data-orientation='vertical'] {
+  flex-direction: row;
+}
+
+.list {
+  display: flex;
+  gap: var(--bui-space-1);
+  border-bottom: 1px solid var(--bui-color-border);
+}
+.list[data-orientation='vertical'] {
+  flex-direction: column;
+  border-bottom: none;
+  border-inline-end: 1px solid var(--bui-color-border);
+}
+
+.tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bui-space-2);
+  padding: var(--bui-space-2) var(--bui-space-3);
+  background: transparent;
+  border: none;
+  font-family: var(--bui-font-sans);
+  font-size: var(--bui-font-size-sm);
+  font-weight: var(--bui-font-weight-medium);
+  color: var(--bui-color-foreground-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color var(--bui-transition-fast) var(--bui-ease-standard);
+}
+
+.tab:hover:not([data-disabled]) {
+  color: var(--bui-color-foreground);
+}
+.tab[data-state='active'] {
+  color: var(--bui-color-primary);
+}
+.tab[data-disabled] {
+  color: var(--bui-color-foreground-subtle);
+  cursor: not-allowed;
+}
+.tab:focus-visible {
+  outline: 2px solid var(--bui-color-focus-ring);
+  outline-offset: -2px;
+  border-radius: var(--bui-radius-sm);
+}
+
+/* Active indicator. */
+.tab::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--bui-color-primary);
+  transform: scaleX(0);
+  transition: transform var(--bui-transition-fast) var(--bui-ease-standard);
+}
+.tab[data-state='active']::after {
+  transform: scaleX(1);
+}
+.list[data-orientation='vertical'] .tab::after {
+  inset-block: 0;
+  inset-inline: auto -1px;
+  width: 2px;
+  height: auto;
+  transform: scaleY(0);
+}
+.list[data-orientation='vertical'] .tab[data-state='active']::after {
+  transform: scaleY(1);
+}
+
+.panels {
+  flex: 1 1 auto;
+}
+
+.panel {
+  outline: none;
+}
+.panel:focus-visible {
+  outline: 2px solid var(--bui-color-focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--bui-radius-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tab,
+  .tab::after {
+    transition: none;
+  }
+}

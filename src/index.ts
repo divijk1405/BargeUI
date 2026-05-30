@@ -28,6 +28,14 @@ export {
   type ModalCloseProps,
 } from './components/Modal';
 export { Tooltip, type TooltipProps, type TooltipPlacement } from './components/Tooltip';
+export {
+  Tabs,
+  type TabsRootProps,
+  type TabsTabProps,
+  type TabsPanelProps,
+  type TabsOrientation,
+  type TabsActivationMode,
+} from './components/Tabs';
 
 // Theme
 export { ThemeProvider, type ThemeProviderProps } from './theme/ThemeProvider';

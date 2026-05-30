@@ -28,7 +28,7 @@ Storybook-driven.
 | 5   | Input, Checkbox, Radio, Switch    | ✅ Shipped |
 | 6   | Modal / Dialog                    | ✅ Shipped |
 | 7   | Tooltip                           | ✅ Shipped |
-| 8   | Tabs                              | 🚧 Planned |
+| 8   | Tabs                              | ✅ Shipped |
 | 9   | Toast                             | 🚧 Planned |
 | 10  | Select (combobox)                 | 🚧 Planned |
 | 11  | Library build + tree-shaking      | 🚧 Planned |
