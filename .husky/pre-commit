@@ -1,0 +1,8 @@
+echo "🚦 Running pre-commit checks..."
+
+# Lint + format only the staged files (fast path).
+npx lint-staged
+
+# Project-wide guarantees: types must compile and tests must pass.
+npm run typecheck
+npm run test
