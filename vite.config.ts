@@ -21,6 +21,8 @@ export default defineConfig({
         'src/**/*.test.{ts,tsx}',
         'src/**/index.ts',
         'src/index.ts',
+        'src/foundations/**', // Storybook-only documentation helpers
+        'src/**/*.d.ts',
       ],
     },
   },

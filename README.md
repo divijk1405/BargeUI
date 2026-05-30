@@ -24,7 +24,7 @@ Storybook-driven.
 | 1   | Project scaffold + strict tooling | ✅ Shipped |
 | 2   | Design tokens + ThemeProvider     | ✅ Shipped |
 | 3   | Storybook + a11y addons           | ✅ Shipped |
-| 4   | Button + ButtonGroup              | 🚧 Planned |
+| 4   | Button + ButtonGroup              | ✅ Shipped |
 | 5   | Input, Checkbox, Radio, Switch    | 🚧 Planned |
 | 6   | Modal / Dialog                    | 🚧 Planned |
 | 7   | Tooltip                           | 🚧 Planned |
